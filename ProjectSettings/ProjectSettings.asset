@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!129 &1
+PlayerSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 27
+  companyName: ChiefOgbede
+  productName: Android Export Probe
+  applicationIdentifier:
+    Android: com.chiefogbede.androidprobe
+  AndroidMinSdkVersion: 26
+  AndroidTargetSdkVersion: 0
+  AndroidTargetArchitectures: 3
+  scriptingBackend:
+    Android: 1
+  bundleVersion: 1.0
+  AndroidBundleVersionCode: 1
